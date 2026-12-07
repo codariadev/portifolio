@@ -533,6 +533,182 @@ a {
   gap: 1rem;
 }
 
+/* Vitrine de landing pages: previews desktop + mobile no topo do card */
+.project-images {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 0.75rem;
+  margin: -0.4rem -0.4rem 0.4rem;
+}
+
+.project-images img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.project-images img:first-child {
+  aspect-ratio: 16 / 10;
+}
+
+.project-images img:last-child {
+  aspect-ratio: 9 / 16;
+}
+
+/* Seção separada da vitrine de templates */
+.templates {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.template-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.template-card h3 {
+  font-size: 1.3rem;
+}
+
+.template-card p {
+  color: var(--muted);
+}
+
+/* O botão envolve só o recorte da prévia; o card não cresce com a imagem */
+.template-preview {
+  display: block;
+  padding: 0;
+  margin: -0.4rem -0.4rem 0.4rem;
+  border: none;
+  background: none;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.template-preview:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+.template-images {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 0.75rem;
+  height: 180px;
+  overflow: hidden;
+}
+
+.template-images img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+/* Modal da prévia completa */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgb(12 20 34 / 0.8);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem;
+  overflow-y: auto;
+}
+
+.modal-content {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  width: min(1080px, 100%);
+  max-height: calc(100vh - 4rem);
+  overflow-y: auto;
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.modal-head h3 {
+  font-size: 1.4rem;
+}
+
+.modal-close {
+  font: inherit;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.modal-close:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.modal-desc {
+  color: var(--muted);
+}
+
+.modal-images {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 1rem;
+  align-items: start;
+}
+
+.modal-images figure {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.modal-images figcaption {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.modal-images img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
 .project-links {
   display: flex;
   gap: 1.25rem;
@@ -657,8 +833,17 @@ a {
   }
 
   .skills,
-  .projects {
+  .projects,
+  .templates {
     grid-template-columns: 1fr;
+  }
+
+  .project-images {
+    grid-template-columns: 1fr 90px;
+  }
+
+  .template-images {
+    grid-template-columns: 1fr 90px;
   }
 }
 

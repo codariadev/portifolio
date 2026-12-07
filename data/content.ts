@@ -132,6 +132,68 @@ export const content = {
         repo: "https://github.com/codariadev/securusauth",
       },
     ],
+    templates: [
+      {
+        title: "Estética — Lumina Estética",
+        description:
+          "Template de landing page para estética, com agendamento pelo WhatsApp. Exemplo fictício, no mesmo padrão da landing da Luisa Reis: SEO, robots, sitemap, metadata e JSON-LD.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/estetica-01-desktop.png",
+          mobile: "/assets/lps/estetica-01-mobile.png",
+        },
+      },
+      {
+        title: "Psicologia — Helena Vasques",
+        description:
+          "Template de landing page para psicologia, com agendamento de sessão pelo WhatsApp. Exemplo fictício (CRP). Sem depoimentos, sem preço e sem promessa de resultado, conforme as regras do CRP.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/psicologia-01-desktop.png",
+          mobile: "/assets/lps/psicologia-01-mobile.png",
+        },
+      },
+      {
+        title: "Doceria — Forno da Amora",
+        description:
+          "Template de landing page para doceria, com vitrine e pedido pelo WhatsApp. Exemplo fictício em Pagani, Palhoça. Bolos de encomenda, doces de vitrine e café.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/doceria-01-desktop.png",
+          mobile: "/assets/lps/doceria-01-mobile.png",
+        },
+      },
+      {
+        title: "Buffet — Quilo do Cais",
+        description:
+          "Template de landing page para buffet e marmitaria, com cardápio do dia, marmitas e orçamento de eventos pelo WhatsApp. Exemplo fictício no Centro de Palhoça.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/buffet-01-desktop.png",
+          mobile: "/assets/lps/buffet-01-mobile.png",
+        },
+      },
+      {
+        title: "Restaurante — Brasa do Morro",
+        description:
+          "Template de landing page para restaurante, com cardápio e pedido por delivery pelo WhatsApp. Exemplo fictício em Pedra Branca, Palhoça. Brasa, massas e entrega no bairro.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/restaurante-01-desktop.png",
+          mobile: "/assets/lps/restaurante-01-mobile.png",
+        },
+      },
+      {
+        title: "Prestadores de Serviço — Costa Elétrica",
+        description:
+          "Template de landing page para prestadores de serviço, com orçamento pelo WhatsApp e faixa de demonstração. Exemplo fictício: eletricista em Palhoça.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/prestadores-servico-01-desktop.png",
+          mobile: "/assets/lps/prestadores-servico-01-mobile.png",
+        },
+      },
+    ],
     challenges: [
       {
         title: "Weather API",
@@ -168,6 +230,7 @@ export const content = {
         ["Formação", "#formacao"],
         ["Habilidades", "#habilidades"],
         ["Projetos", "#projetos"],
+        ["Templates", "#templates"],
         ["Desafios", "#desafios"],
       ],
       available: "Disponível para novos projetos",
@@ -180,6 +243,8 @@ export const content = {
       coursesTitle: "Cursos e certificados",
       skillsTitle: "Habilidades",
       projectsTitle: "Projetos",
+      templatesTitle: "Templates de Landing Page",
+      templatesNote: "Landing pages prontas por setor, no padrão da landing da Luisa Reis. Os exemplos são fictícios; conteúdo e fotos são trocados para cada cliente.",
       challengesTitle: "Desafios",
       challengesNote: "Exercícios práticos para treinar e testar novas ideias.",
       contactTitle: "Vamos construir algo juntos?",
@@ -334,6 +399,68 @@ export const content = {
         repo: "https://github.com/codariadev/securusauth",
       },
     ],
+    templates: [
+      {
+        title: "Beauty Salon — Lumina Estética",
+        description:
+          "Landing page template for beauty salons, with WhatsApp booking. Fictional example, following the same standard as the Luisa Reis landing page: SEO, robots, sitemap, metadata and JSON-LD.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/estetica-01-desktop.png",
+          mobile: "/assets/lps/estetica-01-mobile.png",
+        },
+      },
+      {
+        title: "Psychology — Helena Vasques",
+        description:
+          "Landing page template for psychology practices, with WhatsApp session booking. Fictional example (CRP). No testimonials, no pricing and no outcome promises, following CRP rules.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/psicologia-01-desktop.png",
+          mobile: "/assets/lps/psicologia-01-mobile.png",
+        },
+      },
+      {
+        title: "Bakery — Forno da Amora",
+        description:
+          "Landing page template for bakeries, with a showcase and WhatsApp ordering. Fictional example in Pagani, Palhoça. Custom cakes, showcase sweets and coffee.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/doceria-01-desktop.png",
+          mobile: "/assets/lps/doceria-01-mobile.png",
+        },
+      },
+      {
+        title: "Buffet — Quilo do Cais",
+        description:
+          "Landing page template for buffets and lunchbox services, with a daily menu, lunchboxes and event quotes via WhatsApp. Fictional example downtown Palhoça.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/buffet-01-desktop.png",
+          mobile: "/assets/lps/buffet-01-mobile.png",
+        },
+      },
+      {
+        title: "Restaurant — Brasa do Morro",
+        description:
+          "Landing page template for restaurants, with a menu and delivery ordering via WhatsApp. Fictional example in Pedra Branca, Palhoça. Grill, pasta and neighborhood delivery.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/restaurante-01-desktop.png",
+          mobile: "/assets/lps/restaurante-01-mobile.png",
+        },
+      },
+      {
+        title: "Service Providers — Costa Elétrica",
+        description:
+          "Landing page template for service providers, with WhatsApp quotes and a demo banner. Fictional example: electrician in Palhoça.",
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        images: {
+          desktop: "/assets/lps/prestadores-servico-01-desktop.png",
+          mobile: "/assets/lps/prestadores-servico-01-mobile.png",
+        },
+      },
+    ],
     challenges: [
       {
         title: "Weather API",
@@ -370,6 +497,7 @@ export const content = {
         ["Education", "#formacao"],
         ["Skills", "#habilidades"],
         ["Projects", "#projetos"],
+        ["Templates", "#templates"],
         ["Challenges", "#desafios"],
       ],
       available: "Available for new projects",
@@ -382,6 +510,8 @@ export const content = {
       coursesTitle: "Courses and certificates",
       skillsTitle: "Skills",
       projectsTitle: "Projects",
+      templatesTitle: "Landing Page Templates",
+      templatesNote: "Ready-made landing pages by sector, following the Luisa Reis landing page standard. The examples are fictional; content and photos are swapped for each client.",
       challengesTitle: "Challenges",
       challengesNote: "Practical exercises to train and test new ideas.",
       contactTitle: "Let's build something together?",
@@ -416,6 +546,15 @@ export type Project = {
   repo?: string;
   status?: boolean;
   version?: string;
+  image?: string;
+  images?: { desktop: string; mobile: string };
+};
+
+export type Template = {
+  title: string;
+  description: string;
+  stack: string[];
+  images: { desktop: string; mobile: string };
 };
 
 export type StudyItem = {

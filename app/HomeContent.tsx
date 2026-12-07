@@ -2,13 +2,14 @@
 
 import Avatar from "@/components/Avatar";
 import Projects from "@/components/Projects";
+import Templates from "@/components/Templates";
 import Study from "@/components/Study";
 import { useLanguage } from "@/context/LanguageContext";
 import LanguageToggle from "@/components/LanguageToggle";
 
 export default function HomeContent() {
   const { t, lang } = useLanguage();
-  const { profile, about, education, courses, projects, challenges, skillGroups, ui } = t;
+  const { profile, about, education, courses, projects, templates, challenges, skillGroups, ui } = t;
 
   const whatsappUrl = `https://wa.me/${profile.whatsapp}?text=${encodeURIComponent(ui.whatsappMessage)}`;
 
@@ -106,6 +107,12 @@ export default function HomeContent() {
         <section id="projetos" className="section wrap">
           <h2>{ui.projectsTitle}</h2>
           <Projects projects={projects} key={lang}/>
+        </section>
+
+        <section id="templates" className="section wrap">
+          <h2>{ui.templatesTitle}</h2>
+          <p className="section-note">{ui.templatesNote}</p>
+          <Templates templates={templates} key={lang} />
         </section>
 
         <section id="desafios" className="section wrap">
