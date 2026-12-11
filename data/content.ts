@@ -65,7 +65,7 @@ export const content = {
           "Plataforma SaaS multi-tenant para gestão de barbearias e salões, com módulos de agendamento, clientes, profissionais, serviços, estoque, financeiro, comissões e relatórios. Em desenvolvimento, com arquitetura em Next.js e Postgres (Drizzle).",
         category: "Web" as const,
         stack: ["Next.js", "React", "TypeScript", "Postgres", "Drizzle", "Tailwind CSS"],
-        repo: "https://github.com/codariadev/codaria-saas",
+      
       },
       {
         title: "Producer / Consumer com Node.js + RabbitMQ",
@@ -332,7 +332,7 @@ export const content = {
           "Multi-tenant SaaS for barbershop and salon management (scheduling, clients, staff, services, inventory, finance, commissions, and reports). In progress, built with Next.js and Postgres (Drizzle).",
         category: "Web" as const,
         stack: ["Next.js", "React", "TypeScript", "Postgres", "Drizzle", "Tailwind CSS"],
-        repo: "https://github.com/codariadev/codaria-saas",
+       
       },
       {
         title: "Producer / Consumer with Node.js + RabbitMQ",
