@@ -8,7 +8,7 @@ export const content = {
       role: "Desenvolvedor Full-Stack",
       headline: "Sistemas rápidos, APIs robustas e arquiteturas feitas para durar.",
       intro:
-        "Desenvolvo aplicações web com foco em performance, usabilidade e design. Trabalho na construção de interfaces com Next.js, Angular e Vue, e na estruturação de dados e APIs com Python e Firebase.",
+        "Desenvolvo aplicações web com foco em performance, usabilidade e design. Construo sistemas completos com Next.js, React e TypeScript, banco PostgreSQL, pagamentos online e SEO técnico — incluindo produtos próprios por contratação para barbearias, salões e produtoras de eventos.",
       location: "Palhoça/SC, Brasil",
       whatsapp: "5548920048026",
       linkedin: "https://www.linkedin.com/in/lucasealves/",
@@ -59,13 +59,13 @@ export const content = {
         version: "v1.0.0",
       },
       {
-        title: "Codaria SaaS — Plataforma de Gestão para Barbearias e Salões",
-        status: false,
+        title: "Cardápio Digital — Pedido pelo WhatsApp",
+        status: true,
         description:
-          "Plataforma SaaS multi-tenant para gestão de barbearias e salões, com módulos de agendamento, clientes, profissionais, serviços, estoque, financeiro, comissões e relatórios. Em desenvolvimento, com arquitetura em Next.js e Postgres (Drizzle).",
+          "Cardápio digital multi-tenant para restaurantes e lanchonetes: cada estabelecimento tem seu link próprio para QR code, com categorias, produtos com foto e preço, carrinho e pedido finalizado no WhatsApp da loja. Painel do dono para editar produtos, preços, disponibilidade e dados do estabelecimento.",
         category: "Web" as const,
-        stack: ["Next.js", "React", "TypeScript", "Postgres", "Drizzle", "Tailwind CSS"],
-      
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        repo: "https://github.com/codariadev/cardapio-digital",
       },
       {
         title: "Producer / Consumer com Node.js + RabbitMQ",
@@ -202,26 +202,49 @@ export const content = {
         repo: "https://github.com/codariadev/desafio-st1",
       },
     ],
+    solutions: [
+      {
+        title: "Codaria SaaS",
+        tagline: "Sistema de gestão para barbearias e salões",
+        description:
+          "Agendamento, clientes, financeiro, PDV com estoque, comissões e filiais em um sistema só — sem planilha e sem caderno. Planos a partir de R$ 200/mês.",
+        href: "/codaria-saas",
+        stack: ["Agendamento online", "Financeiro e PDV", "Filiais", "Modo recepcionista"],
+      },
+      {
+        title: "CodariaTickets",
+        tagline: "Venda de ingressos online com QR code",
+        description:
+          "Sua produtora vende ingressos com Pix e cartão, o dinheiro cai direto na conta dela, e a portaria valida o QR code pelo celular conferindo o documento. Contratação por evento.",
+        href: "/codaria-tickets",
+        stack: ["Pix e cartão", "QR code único", "Portaria com scanner", "Relatórios de venda"],
+      },
+    ],
     skillGroups: [
       {
         title: "Frontend",
-        text: "Interfaces responsivas, componentes reutilizáveis e atenção à performance.",
-        items: ["React", "Next.js", "Angular", "Vue", "HTML", "CSS", "JavaScript"],
+        text: "Interfaces responsivas, componentes reutilizáveis, performance e SEO técnico.",
+        items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Angular", "Vue", "HTML", "CSS", "JavaScript"],
+      },
+      {
+        title: "Backend e dados",
+        text: "APIs, autenticação e sessões, bancos relacionais e arquitetura SaaS multi-tenant.",
+        items: ["Node.js", "PostgreSQL", "Neon", "Drizzle ORM", "Firebase", "Python", "Autenticação e sessões", "Multi-tenant / SaaS"],
+      },
+      {
+        title: "Pagamentos e integrações",
+        text: "Cobrança online, Pix, assinaturas e leitura de QR code pela câmera do celular.",
+        items: ["Mercado Pago (Orders API)", "Pix", "Assinaturas recorrentes", "Webhooks", "QR code", "Scanner pela câmera"],
+      },
+      {
+        title: "SEO e entrega",
+        text: "Páginas rápidas que o Google encontra, deploy contínuo e versionamento organizado.",
+        items: ["SEO técnico", "Metadata e Open Graph", "JSON-LD", "Sitemap e robots", "Vercel", "Git", "GitHub"],
       },
       {
         title: "Mobile",
-        text: "Apps multiplataforma com um único código base.",
+        text: "Apps multiplataforma com uma única base de código.",
         items: ["React Native", "Expo"],
-      },
-      {
-        title: "Dados e backend",
-        text: "Automação, análise de dados e integrações com serviços na nuvem.",
-        items: ["Python", "Node.js", "TypeScript", "PostgreSQL", "Firebase", "Streamlit", "Plotly"],
-      },
-      {
-        title: "Fluxo de trabalho",
-        text: "Versionamento organizado e entregas colaborativas.",
-        items: ["Git", "Git Flow", "Vercel"],
       },
     ],
     ui: {
@@ -229,6 +252,7 @@ export const content = {
         ["Sobre", "#sobre"],
         ["Formação", "#formacao"],
         ["Habilidades", "#habilidades"],
+        ["Soluções", "#solucoes"],
         ["Projetos", "#projetos"],
         ["Templates", "#templates"],
         ["Desafios", "#desafios"],
@@ -242,6 +266,9 @@ export const content = {
       graduation: "Graduação",
       coursesTitle: "Cursos e certificados",
       skillsTitle: "Habilidades",
+      solutionsTitle: "Soluções por contratação",
+      solutionsNote: "Produtos prontos, contratados direto comigo: eu configuro, acompanho e dou suporte. Conheça cada um na página de apresentação.",
+      seeSolution: "Conhecer a solução",
       projectsTitle: "Projetos",
       templatesTitle: "Templates de Landing Page",
       templatesNote: "Landing pages prontas por setor, no padrão da landing da Luisa Reis. Os exemplos são fictícios; conteúdo e fotos são trocados para cada cliente.",
@@ -275,7 +302,7 @@ export const content = {
       role: "Full-Stack Developer",
       headline: "Fast systems, robust APIs, and architectures built to last.",
       intro:
-        "I develop web applications focused on performance, usability, and design. I work on building interfaces with Next.js, Angular, and Vue, and structuring data and APIs with Python and Firebase.",
+        "I develop web applications focused on performance, usability, and design. I build complete systems with Next.js, React, and TypeScript, PostgreSQL databases, online payments, and technical SEO — including my own hire-ready products for barbershops, salons, and event producers.",
       location: "Palhoça, Santa Catarina, Brazil",
       whatsapp: "5548920048026",
       linkedin: "https://www.linkedin.com/in/lucasealves/",
@@ -326,13 +353,13 @@ export const content = {
         version: "v1.0.0",
       },
       {
-        title: "Codaria SaaS — Management Platform for Barbershops and Salons",
-        status: false,
+        title: "Digital Menu — WhatsApp Ordering",
+        status: true,
         description:
-          "Multi-tenant SaaS for barbershop and salon management (scheduling, clients, staff, services, inventory, finance, commissions, and reports). In progress, built with Next.js and Postgres (Drizzle).",
+          "Multi-tenant digital menu for restaurants and snack bars: each business gets its own QR-code link with categories, products with photos and prices, a cart, and checkout through the store's WhatsApp. Owner panel to edit products, prices, availability, and business details.",
         category: "Web" as const,
-        stack: ["Next.js", "React", "TypeScript", "Postgres", "Drizzle", "Tailwind CSS"],
-       
+        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS v4"],
+        repo: "https://github.com/codariadev/cardapio-digital",
       },
       {
         title: "Producer / Consumer with Node.js + RabbitMQ",
@@ -469,26 +496,49 @@ export const content = {
         repo: "https://github.com/codariadev/desafio-st1",
       },
     ],
+    solutions: [
+      {
+        title: "Codaria SaaS",
+        tagline: "Management system for barbershops and salons",
+        description:
+          "Scheduling, clients, finance, POS with inventory, commissions, and branches in one system — no spreadsheets, no notebooks. Plans from R$ 200/month.",
+        href: "/codaria-saas",
+        stack: ["Online scheduling", "Finance and POS", "Branches", "Receptionist mode"],
+      },
+      {
+        title: "CodariaTickets",
+        tagline: "Online ticket sales with QR codes",
+        description:
+          "Your production company sells tickets with Pix and card, the money lands directly in its account, and the door validates QR codes by phone while checking ID. Hired per event.",
+        href: "/codaria-tickets",
+        stack: ["Pix and card", "Unique QR codes", "Door scanner", "Sales reports"],
+      },
+    ],
     skillGroups: [
       {
         title: "Frontend",
-        text: "Responsive interfaces, reusable components, and attention to performance.",
-        items: ["React", "Next.js", "Angular", "Vue", "HTML", "CSS", "JavaScript"],
+        text: "Responsive interfaces, reusable components, performance, and technical SEO.",
+        items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Angular", "Vue", "HTML", "CSS", "JavaScript"],
+      },
+      {
+        title: "Backend and data",
+        text: "APIs, authentication and sessions, relational databases, and multi-tenant SaaS architecture.",
+        items: ["Node.js", "PostgreSQL", "Neon", "Drizzle ORM", "Firebase", "Python", "Authentication and sessions", "Multi-tenant / SaaS"],
+      },
+      {
+        title: "Payments and integrations",
+        text: "Online billing, Pix, subscriptions, and QR-code scanning with the phone camera.",
+        items: ["Mercado Pago (Orders API)", "Pix", "Recurring subscriptions", "Webhooks", "QR codes", "Camera scanner"],
+      },
+      {
+        title: "SEO and delivery",
+        text: "Fast pages that Google can find, continuous deployment, and organized versioning.",
+        items: ["Technical SEO", "Metadata and Open Graph", "JSON-LD", "Sitemap and robots", "Vercel", "Git", "GitHub"],
       },
       {
         title: "Mobile",
         text: "Cross-platform apps with a single codebase.",
         items: ["React Native", "Expo"],
-      },
-      {
-        title: "Data and Backend",
-        text: "Automation, data analysis, and integrations with cloud services.",
-        items: ["Python", "Node.js", "TypeScript", "PostgreSQL", "Firebase", "Streamlit", "Plotly"],
-      },
-      {
-        title: "Workflow",
-        text: "Organized versioning and collaborative deliveries.",
-        items: ["Git", "Git Flow", "Vercel"],
       },
     ],
     ui: {
@@ -496,6 +546,7 @@ export const content = {
         ["About", "#sobre"],
         ["Education", "#formacao"],
         ["Skills", "#habilidades"],
+        ["Solutions", "#solucoes"],
         ["Projects", "#projetos"],
         ["Templates", "#templates"],
         ["Challenges", "#desafios"],
@@ -509,6 +560,9 @@ export const content = {
       graduation: "Degree",
       coursesTitle: "Courses and certificates",
       skillsTitle: "Skills",
+      solutionsTitle: "Solutions you can hire",
+      solutionsNote: "Ready-made products hired directly from me: I set them up, follow along, and provide support. See each presentation page.",
+      seeSolution: "See the solution",
       projectsTitle: "Projects",
       templatesTitle: "Landing Page Templates",
       templatesNote: "Ready-made landing pages by sector, following the Luisa Reis landing page standard. The examples are fictional; content and photos are swapped for each client.",

@@ -9,7 +9,7 @@ import LanguageToggle from "@/components/LanguageToggle";
 
 export default function HomeContent() {
   const { t, lang } = useLanguage();
-  const { profile, about, education, courses, projects, templates, challenges, skillGroups, ui } = t;
+  const { profile, about, education, courses, projects, templates, challenges, skillGroups, solutions, ui } = t;
 
   const whatsappUrl = `https://wa.me/${profile.whatsapp}?text=${encodeURIComponent(ui.whatsappMessage)}`;
 
@@ -102,6 +102,27 @@ export default function HomeContent() {
               </article>
             ))}
           </div>
+        </section>
+
+
+        <section id="solucoes" className="section wrap">
+          <h2>{ui.solutionsTitle}</h2>
+          <p className="section-note">{ui.solutionsNote}</p>
+          <ul className="solutions">
+            {solutions.map((sol) => (
+              <li key={sol.title} className="solution">
+                <p className="solution-tagline">{sol.tagline}</p>
+                <h3>{sol.title}</h3>
+                <p>{sol.description}</p>
+                <ul className="tags">
+                  {sol.stack.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <div className="project-links">
+                  <a href={sol.href}>{ui.seeSolution} →</a>
+                </div>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section id="projetos" className="section wrap">
