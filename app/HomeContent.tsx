@@ -158,6 +158,9 @@ export default function HomeContent() {
           <p>{ui.contactText}</p>
           <a className="btn" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
             {ui.whatsappCta}
+          </a>{" "}
+          <a className="btn btn-ghost" href={`mailto:${profile.email}`}>
+            {profile.email}
           </a>
         </section>
       </main>
@@ -170,6 +173,7 @@ export default function HomeContent() {
             <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={profile.x} target="_blank" rel="noopener noreferrer">X</a>
             <a href={profile.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href={`mailto:${profile.email}`}>{profile.email}</a>
           </p>
         </div>
       </footer>
