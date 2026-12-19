@@ -27,12 +27,12 @@
   --accent: #792d8e;
   --accent-ink: #ffffff;
   --signal: #792d8e;
-  --band: #111111;
-  --band-ink: #f5f0e8;
-  --band-muted: #b8aec4;
-  --band-line: #332a40;
-  --band-accent: #b565d8;
-  --band-accent-ink: #111111;
+  --band: #f5f0e8;
+  --band-ink: #111111;
+  --band-muted: #5a5468;
+  --band-line: #d8cce2;
+  --band-accent: #792d8e;
+  --band-accent-ink: #ffffff;
   color-scheme: light;
 }
 
@@ -648,6 +648,8 @@ a {
 
 .solutions {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
 }
 
 .skills,
@@ -738,9 +740,16 @@ a {
   padding-top: 0.75rem;
 }
 
-.solution .tags,
 .project .tags,
 .template-card .tags {
+  margin-top: 0;
+}
+
+.solution .tags {
+  margin-top: auto;
+}
+
+.solution .project-links {
   margin-top: 0;
 }
 
