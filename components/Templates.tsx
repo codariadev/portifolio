@@ -5,7 +5,6 @@ export default function Templates({ templates }: { templates: Template[] }) {
   const [open, setOpen] = useState<Template | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
-  // Fecha com Esc e trava a rolagem da página enquanto o modal está aberto.
   useEffect(() => {
     if (!open) return;
 

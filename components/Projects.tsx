@@ -10,7 +10,6 @@ export default function Projects({ projects }: { projects: Project[] }) {
 
   const [active, setActive] = useState(allFilter);
 
-  // Reset filter to "All" whenever language changes
   useEffect(() => {
     setActive(allFilter);
   }, [lang, allFilter]);

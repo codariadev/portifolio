@@ -1,4 +1,5 @@
 import ProductShots, { type ProductShot } from "./ProductShots";
+import ThemeToggle from "./ThemeToggle";
 
 export type ProductLandingData = {
   eyebrow: string;
@@ -38,24 +39,29 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
       <header className="header">
         <div className="wrap header-in">
           <a href="/" className="brand">
-            Codaria<span>Dev</span>
+            <span className="logo-mark" aria-hidden="true">{"<C/-"}</span>
+            <span className="brand-name">Codaria<span>Dev</span></span>
           </a>
-          <a className="btn btn-sm" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">
-            {data.ctaLabel}
-          </a>
+          <div className="header-actions">
+            <ThemeToggle />
+            <a className="btn btn-sm" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">
+              {data.ctaLabel}
+            </a>
+          </div>
         </div>
       </header>
       <main>
-        <section className="product-hero wrap">
+        <section className="product-hero-band">
+          <div className="product-hero wrap">
           <a className="back-link" href="/#solucoes">
             ← Soluções por contratação
           </a>
-          <p className="eyebrow" style={{ marginTop: "1.5rem" }}>
+          <p className="eyebrow">
             {data.eyebrow}
           </p>
           <h1>{data.title}</h1>
           <p className="lead">{data.lead}</p>
-          <div className="cta" style={{ marginTop: "1.75rem" }}>
+          <div className="cta">
             <a className="btn" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">
               {data.ctaLabel}
             </a>
@@ -63,19 +69,21 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
               Ver planos e condições
             </a>
           </div>
+          </div>
         </section>
 
         <section className="section wrap" aria-labelledby="telas">
-          <h2 id="telas">{data.screenshotsTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">01</p><div><h2 id="telas">{data.screenshotsTitle}</h2></div></div>
           {data.screenshotsNote ? <p className="section-note">{data.screenshotsNote}</p> : null}
           <ProductShots shots={data.screenshots} />
         </section>
 
         <section className="section wrap" aria-labelledby="beneficios">
-          <h2 id="beneficios">{data.benefitsTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">02</p><div><h2 id="beneficios">{data.benefitsTitle}</h2></div></div>
           <div className="product-grid">
-            {data.benefits.map((item) => (
+            {data.benefits.map((item, index) => (
               <article key={item.title} className="product-card">
+                <p className="card-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</p>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
               </article>
@@ -84,10 +92,11 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
         </section>
 
         <section className="section wrap" aria-labelledby="funcionalidades">
-          <h2 id="funcionalidades">{data.featuresTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">03</p><div><h2 id="funcionalidades">{data.featuresTitle}</h2></div></div>
           <div className="product-grid">
-            {data.features.map((item) => (
+            {data.features.map((item, index) => (
               <article key={item.title} className="product-card">
+                <p className="card-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</p>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
               </article>
@@ -96,7 +105,7 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
         </section>
 
         <section className="section wrap" aria-labelledby="como-funciona">
-          <h2 id="como-funciona">{data.stepsTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">04</p><div><h2 id="como-funciona">{data.stepsTitle}</h2></div></div>
           <ol className="product-steps">
             {data.steps.map((step) => (
               <li key={step.title}>
@@ -108,7 +117,7 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
         </section>
 
         <section id="planos" className="section wrap" aria-labelledby="planos-titulo">
-          <h2 id="planos-titulo">{data.plansTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">05</p><div><h2 id="planos-titulo">{data.plansTitle}</h2></div></div>
           <div className="product-grid">
             {data.plans.map((plan) => (
               <article key={plan.name} className="product-card">
@@ -125,14 +134,14 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
             ))}
           </div>
           {data.plansNote ? (
-            <p className="section-note" style={{ marginTop: "1rem" }}>
+            <p className="section-note">
               {data.plansNote}
             </p>
           ) : null}
         </section>
 
         <section className="section wrap" aria-labelledby="perguntas">
-          <h2 id="perguntas">{data.faqTitle}</h2>
+          <div className="section-head"><p className="section-index" aria-hidden="true">06</p><div><h2 id="perguntas">{data.faqTitle}</h2></div></div>
           <div className="faq">
             {data.faq.map((item) => (
               <details key={item.question}>
@@ -143,22 +152,27 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
           </div>
         </section>
 
-        <section className="wrap">
-          <div className="product-cta">
+        <section className="contact-band">
+          <div className="wrap product-cta">
             <h2>{data.finalTitle}</h2>
             <p>{data.finalText}</p>
-            <a className="btn" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">
-              {data.ctaLabel}
-            </a>
+            <a className="contact-email" href="mailto:codariadev@protonmail.com">codariadev@protonmail.com</a>
+            <div className="cta">
+              <a className="btn" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">
+                {data.ctaLabel}
+              </a>
+              <a className="btn btn-ghost" href="mailto:codariadev@protonmail.com">codariadev@protonmail.com</a>
+            </div>
           </div>
         </section>
       </main>
       <footer className="footer">
         <div className="wrap footer-in">
-          <p>© {new Date().getFullYear()} Codaria Desenvolvimento Web. Todos os direitos reservados.</p>
+          <p><span className="logo-mark" aria-hidden="true">{"<C/-"}</span> © {new Date().getFullYear()} Codaria Desenvolvimento Web. Todos os direitos reservados.</p>
           <p>
             <a href="/">Portfólio</a>
             <a href="/#solucoes">Soluções</a>
+            <a href="mailto:codariadev@protonmail.com">codariadev@protonmail.com</a>
           </p>
         </div>
       </footer>

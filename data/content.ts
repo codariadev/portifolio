@@ -291,7 +291,7 @@ export const content = {
       completed: "Concluído",
       facts: [
         { value: `+${new Date().getFullYear() - 2022}`, label: "de experiência em programação" },
-        { value: "", label: "projetos publicados" }, // preenchido com projects.length
+        { value: "", label: "projetos publicados" },
         { value: "3", label: "frameworks frontend no dia a dia" },
       ],
     },
@@ -586,7 +586,7 @@ export const content = {
       completed: "Completed",
       facts: [
         { value: `+${new Date().getFullYear() - 2022}`, label: "years of programming experience" },
-        { value: "", label: "published projects" }, // filled from projects.length
+        { value: "", label: "published projects" },
         { value: "3", label: "frontend frameworks used daily" },
       ],
     },
@@ -624,8 +624,6 @@ export type StudyItem = {
   description?: string;
 };
 
-// "Projetos publicados" acompanha a lista. Itens em andamento continuam
-// no portfólio, então seguem na contagem — o mesmo critério de projects.length.
 const publishedProjectLabels = new Set(["projetos publicados", "published projects"]);
 
 for (const lang of ["pt", "en"] as const) {
