@@ -1,5 +1,6 @@
 import ProductShots, { type ProductShot } from "./ProductShots";
 import ThemeToggle from "./ThemeToggle";
+import LogoMark from "./LogoMark";
 
 export type ProductLandingData = {
   eyebrow: string;
@@ -39,7 +40,7 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
       <header className="header">
         <div className="wrap header-in">
           <a href="/" className="brand">
-            <span className="logo-mark" aria-hidden="true">{"<C/-"}</span>
+            <LogoMark />
             <span className="brand-name">Codaria<span>Dev</span></span>
           </a>
           <div className="header-actions">
@@ -168,7 +169,7 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
       </main>
       <footer className="footer">
         <div className="wrap footer-in">
-          <p><span className="logo-mark" aria-hidden="true">{"<C/-"}</span> © {new Date().getFullYear()} Codaria Desenvolvimento Web. Todos os direitos reservados.</p>
+          <p><LogoMark /> © {new Date().getFullYear()} Codaria Desenvolvimento Web. Todos os direitos reservados.</p>
           <p>
             <a href="/">Portfólio</a>
             <a href="/#solucoes">Soluções</a>

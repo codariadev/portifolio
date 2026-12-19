@@ -7,6 +7,7 @@ import Study from "@/components/Study";
 import ThemeToggle from "@/components/ThemeToggle";
 import { useLanguage } from "@/context/LanguageContext";
 import LanguageToggle from "@/components/LanguageToggle";
+import LogoMark from "@/components/LogoMark";
 
 function SectionHead({ index, title, note }: { index: string; title: string; note?: string }) {
   return (
@@ -67,7 +68,7 @@ export default function HomeContent() {
       <header className="header">
         <div className="wrap header-in">
           <a href="#topo" className="brand">
-            <span className="logo-mark" aria-hidden="true">{"<C/-"}</span>
+            <LogoMark />
             <span className="brand-name">Codaria<span>Dev</span></span>
           </a>
           <nav aria-label="Principal">
@@ -84,7 +85,7 @@ export default function HomeContent() {
         <section id="topo" className="hero-band">
           <div className="wrap hero">
             <div className="hero-text">
-              <p className="eyebrow"><span aria-hidden="true">{"<C/-"}</span> CodariaDev — {profile.location}</p>
+              <p className="eyebrow"><LogoMark />CodariaDev — {profile.location}</p>
               <h1>{copy.heroTitle}</h1>
               <p className="hero-headline">{profile.headline}</p>
               <p className="lead">{profile.welcome} {profile.name}, {profile.role.toLowerCase()}. {profile.intro}</p>
@@ -108,9 +109,9 @@ export default function HomeContent() {
           </div>
           <div className="strip" aria-hidden="true">
             <div className="wrap strip-in">
-              {productCards.map((card) => <span key={card.title}>{card.title}</span>)}
-              <span>{ui.templatesTitle}</span>
-              <span>{profile.role}</span>
+              {productCards.map((card) => <span key={card.title}><LogoMark />{card.title}</span>)}
+              <span><LogoMark />{ui.templatesTitle}</span>
+              <span><LogoMark />{profile.role}</span>
             </div>
           </div>
         </section>
@@ -198,7 +199,7 @@ export default function HomeContent() {
 
         <section id="contato" className="contact-band">
           <div className="wrap contact">
-            <p className="eyebrow"><span aria-hidden="true">{"<C/-"}</span> CodariaDev — {profile.location}</p>
+            <p className="eyebrow"><LogoMark />CodariaDev — {profile.location}</p>
             <h2>{ui.contactTitle}</h2>
             <p>{ui.contactText}</p>
             <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -211,7 +212,7 @@ export default function HomeContent() {
       </main>
       <footer className="footer">
         <div className="wrap footer-in">
-          <p><span className="logo-mark" aria-hidden="true">{"<C/-"}</span> © {new Date().getFullYear()} Codaria Desenvolvimento Web. {ui.footer}</p>
+          <p><LogoMark /> © {new Date().getFullYear()} Codaria Desenvolvimento Web. {ui.footer}</p>
           <p>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>

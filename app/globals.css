@@ -140,7 +140,7 @@ a {
 
 .brand {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.55rem;
   font-family: var(--font-display), system-ui, sans-serif;
   font-weight: 800;
@@ -155,13 +155,40 @@ a {
 }
 
 .logo-mark {
-  color: var(--band-accent);
-  font-weight: 900;
-  letter-spacing: -0.08em;
+  --logo-body: var(--ink);
+  --logo-cut: var(--accent);
+  display: inline-block;
+  height: 1.15rem;
+  width: auto;
+  flex: none;
+  vertical-align: middle;
+}
+
+.logo-mark .logo-body {
+  fill: var(--logo-body);
+}
+
+.logo-mark .logo-cut {
+  fill: var(--logo-cut);
+}
+
+.brand .logo-mark {
+  --logo-body: var(--band-ink);
+  --logo-cut: var(--band-accent);
+  height: 2rem;
+}
+
+.eyebrow .logo-mark {
+  --logo-body: var(--band-ink);
+  --logo-cut: var(--band-accent);
+  height: 1rem;
+  margin-right: 0.55rem;
+  vertical-align: -0.22em;
 }
 
 .footer .logo-mark {
-  color: var(--accent);
+  margin-right: 0.35rem;
+  vertical-align: -0.28em;
 }
 
 .header nav ul {
@@ -476,9 +503,13 @@ a {
   font-size: 0.9rem;
 }
 
-.strip-in span::before {
-  content: "<C/- ";
-  opacity: 0.75;
+.strip-in .logo-mark {
+  --logo-body: var(--accent-ink);
+  --logo-cut: var(--accent);
+  height: 0.95rem;
+  margin-right: 0.55rem;
+  vertical-align: -0.18em;
+  opacity: 0.9;
 }
 
 .section {
