@@ -1,5 +1,3 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt = "Lucas Eduardo Alves, desenvolvedor full-stack — CodariaDev";
@@ -7,9 +5,6 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default async function OpenGraphImage() {
-  const logo = await readFile(join(process.cwd(), "public/logo.png"));
-  const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
-
   return new ImageResponse(
     (
       <div
@@ -17,12 +12,12 @@ export default async function OpenGraphImage() {
           width: "100%",
           height: "100%",
           display: "flex",
-          background: "linear-gradient(180deg, #081224 0%, #0e1a34 100%)",
-          color: "#eef2f8",
+          background: "#111111",
+          color: "#F5F0E8",
           position: "relative",
         }}
       >
-        <div style={{ width: 10, height: "100%", background: "#F5C89A", display: "flex" }} />
+        <div style={{ width: 10, height: "100%", background: "#B565D8", display: "flex" }} />
         <div
           style={{
             display: "flex",
@@ -37,7 +32,7 @@ export default async function OpenGraphImage() {
               display: "flex",
               fontSize: 28,
               letterSpacing: 6,
-              color: "#F5C89A",
+              color: "#B565D8",
               fontWeight: 600,
               marginBottom: 20,
             }}
@@ -60,7 +55,7 @@ export default async function OpenGraphImage() {
             style={{
               display: "flex",
               fontSize: 34,
-              color: "#c8d6e8",
+              color: "#E8E0F0",
               marginBottom: 28,
             }}
           >
@@ -70,26 +65,16 @@ export default async function OpenGraphImage() {
             style={{
               width: 180,
               height: 3,
-              background: "#F5C89A",
+              background: "#B565D8",
               display: "flex",
               marginBottom: 22,
             }}
           />
-          <div style={{ display: "flex", fontSize: 24, color: "#9aa8bf" }}>
+          <div style={{ display: "flex", fontSize: 24, color: "#B8AEC4" }}>
             Next.js  ·  React  ·  Firebase
           </div>
         </div>
-        <img
-          src={logoSrc}
-          width={110}
-          height={110}
-          style={{
-            position: "absolute",
-            top: 52,
-            right: 72,
-            objectFit: "contain",
-          }}
-        />
+        <div style={{ position: "absolute", top: 52, right: 72, display: "flex", color: "#B565D8", fontSize: 64, fontWeight: 800, letterSpacing: -2 }}>{"<C/-"}</div>
         <div
           style={{
             position: "absolute",
@@ -97,7 +82,7 @@ export default async function OpenGraphImage() {
             bottom: 48,
             display: "flex",
             fontSize: 24,
-            color: "#9aa8bf",
+            color: "#B8AEC4",
           }}
         >
           codariadev.vercel.app

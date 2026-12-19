@@ -1,24 +1,25 @@
 :root {
-  --bg: #f4f6f8;
-  --surface: #ffffff;
-  --ink: #0f1b2d;
-  --muted: #56637a;
-  --line: #dde3ea;
-  --accent: #2b55f5;
+  --bg: #F5F0E8;
+  --surface: #FFFDF8;
+  --ink: #111111;
+  --muted: #5A5468;
+  --line: #DDD3E6;
+  --accent: #792D8E;
   --accent-ink: #ffffff;
-  --signal: #f2a516;
+  --signal: #792D8E;
   --radius: 14px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0c1422;
-    --surface: #131d30;
-    --ink: #eef2f8;
-    --muted: #9aa8bf;
-    --line: #243149;
-    --accent: #6b8bff;
-    --accent-ink: #0c1422;
+    --bg: #111111;
+    --surface: #1A171F;
+    --ink: #F5F0E8;
+    --muted: #B8AEC4;
+    --line: #332A40;
+    --accent: #B565D8;
+    --accent-ink: #111111;
+    --signal: #B565D8;
   }
 }
 
@@ -626,7 +627,7 @@ a {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgb(12 20 34 / 0.8);
+  background: rgb(17 17 17 / 0.82);
   backdrop-filter: blur(4px);
   display: flex;
   align-items: flex-start;
@@ -1085,7 +1086,7 @@ a {
   width: min(1100px, calc(100vw - 2rem));
   max-height: calc(100dvh - 2rem);
 }
-.shot-lightbox::backdrop { background: rgb(4 10 22 / 0.78); }
+.shot-lightbox::backdrop { background: rgb(17 17 17 / 0.82); }
 .shot-lightbox-figure { margin: 0; display: grid; justify-items: center; gap: 0.75rem; }
 .shot-lightbox-figure img {
   max-width: 100%;
