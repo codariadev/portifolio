@@ -1,6 +1,7 @@
 import ProductShots, { type ProductShot } from "./ProductShots";
 import ThemeToggle from "./ThemeToggle";
 import LogoMark from "./LogoMark";
+import SiteMenu from "./SiteMenu";
 
 export type ProductLandingData = {
   eyebrow: string;
@@ -43,6 +44,27 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
             <LogoMark />
             <span className="brand-name">Codaria<span>Dev</span></span>
           </a>
+          <SiteMenu
+            desktopItems={[
+              { label: "Soluções", href: "/#solucoes" },
+              { label: "Projetos", href: "/#projetos" },
+              { label: "Templates", href: "/#templates" },
+              { label: "Contato", href: "/#contato" },
+            ]}
+            mobileItems={[
+              { label: "Soluções", href: "/#solucoes" },
+              { label: "Sobre", href: "/#sobre" },
+              { label: "Formação", href: "/#formacao" },
+              { label: "Habilidades", href: "/#habilidades" },
+              { label: "Processo", href: "/#processo" },
+              { label: "Projetos", href: "/#projetos" },
+              { label: "Templates", href: "/#templates" },
+              { label: "Desafios", href: "/#desafios" },
+              { label: "Contato", href: "/#contato" },
+            ]}
+          >
+            <ThemeToggle />
+          </SiteMenu>
           <div className="header-actions">
             <ThemeToggle />
             <a className="btn btn-sm" href={data.whatsappUrl} target="_blank" rel="noopener noreferrer">

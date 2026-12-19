@@ -8,6 +8,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 import { useLanguage } from "@/context/LanguageContext";
 import LanguageToggle from "@/components/LanguageToggle";
 import LogoMark from "@/components/LogoMark";
+import SiteMenu from "@/components/SiteMenu";
 
 function SectionHead({ index, title, note }: { index: string; title: string; note?: string }) {
   return (
@@ -71,9 +72,28 @@ export default function HomeContent() {
             <LogoMark />
             <span className="brand-name">Codaria<span>Dev</span></span>
           </a>
-          <nav aria-label="Principal">
-            <ul>{ui.nav.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
-          </nav>
+          <SiteMenu
+            desktopItems={[
+              { label: lang === "pt" ? "Soluções" : "Solutions", href: "#solucoes" },
+              { label: ui.projectsTitle, href: "#projetos" },
+              { label: "Templates", href: "#templates" },
+              { label: lang === "pt" ? "Contato" : "Contact", href: "#contato" },
+            ]}
+            mobileItems={[
+              { label: lang === "pt" ? "Soluções" : "Solutions", href: "#solucoes" },
+              { label: lang === "pt" ? "Sobre" : "About", href: "#sobre" },
+              { label: ui.educationTitle, href: "#formacao" },
+              { label: ui.skillsTitle, href: "#habilidades" },
+              { label: lang === "pt" ? "Processo" : "Process", href: "#processo" },
+              { label: ui.projectsTitle, href: "#projetos" },
+              { label: "Templates", href: "#templates" },
+              { label: ui.challengesTitle, href: "#desafios" },
+              { label: lang === "pt" ? "Contato" : "Contact", href: "#contato" },
+            ]}
+          >
+            <ThemeToggle />
+            <LanguageToggle />
+          </SiteMenu>
           <div className="header-actions">
             <ThemeToggle />
             <LanguageToggle />
