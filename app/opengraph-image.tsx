@@ -55,7 +55,7 @@ export default async function OpenGraphImage() {
             style={{
               display: "flex",
               fontSize: 34,
-              color: "#E8E0F0",
+              color: "#F5F0E8",
               marginBottom: 28,
             }}
           >

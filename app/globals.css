@@ -14,7 +14,7 @@
   --band-line: #332a40;
   --band-accent: #b565d8;
   --band-accent-ink: #111111;
-  --radius: 2px;
+  --radius: 0;
   color-scheme: dark;
 }
 
@@ -40,6 +40,19 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea,
+dialog {
+  border-radius: 0;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 html {
@@ -181,18 +194,19 @@ a {
   align-items: center;
   justify-content: center;
   padding: 0.85rem 1.7rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--accent);
   color: var(--accent-ink);
   font-weight: 800;
   text-decoration: none;
   border: 1px solid var(--accent);
-  transition: transform 0.15s, filter 0.15s;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
 }
 
 .btn:hover {
-  filter: brightness(1.1);
-  transform: translateY(-1px);
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .btn-ghost {
@@ -204,7 +218,6 @@ a {
 .btn-ghost:hover {
   border-color: var(--accent);
   color: var(--accent);
-  filter: none;
 }
 
 .hero-band .btn,
@@ -223,9 +236,10 @@ a {
   border-color: var(--band-line);
 }
 
-.hero-band .btn-ghost:hover,
-.contact-band .btn-ghost:hover,
-.product-hero-band .btn-ghost:hover {
+.hero-band .btn:hover,
+.contact-band .btn:hover,
+.product-hero-band .btn:hover {
+  background: transparent;
   border-color: var(--band-accent);
   color: var(--band-accent);
 }
@@ -239,7 +253,7 @@ a {
 .theme-toggle,
 .lang-toggle {
   border: 1px solid var(--band-line);
-  border-radius: 999px;
+  border-radius: 0;
   color: var(--band-muted);
   font: inherit;
   font-size: 0.8rem;
@@ -367,7 +381,7 @@ a {
   margin-top: 1.75rem;
   padding: 0.35rem 0.9rem;
   border: 1px solid var(--band-line);
-  border-radius: 999px;
+  border-radius: 0;
   color: var(--band-muted);
   font-size: 0.85rem;
   font-weight: 700;
@@ -376,15 +390,8 @@ a {
 .status i {
   width: 0.55rem;
   height: 0.55rem;
-  border-radius: 50%;
+  border-radius: 0;
   background: var(--band-accent);
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  50% {
-    opacity: 0.35;
-  }
 }
 
 .hero-socials {
@@ -602,7 +609,7 @@ a {
 
 .tags li {
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 0;
   padding: 0.18rem 0.65rem;
   font-size: 0.74rem;
   font-weight: 700;
@@ -779,7 +786,7 @@ a {
   flex: none;
   border: 1px solid var(--accent);
   color: var(--accent);
-  border-radius: 999px;
+  border-radius: 0;
   padding: 0.18rem 0.65rem;
   font-size: 0.72rem;
   font-weight: 800;
@@ -793,6 +800,19 @@ a {
   color: var(--accent-ink);
 }
 
+.badge-warning {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+.progress-done span {
+  background: var(--accent);
+}
+
+.percentage-done {
+  color: var(--accent);
+}
+
 .filters {
   display: flex;
   flex-wrap: wrap;
@@ -804,7 +824,7 @@ a {
   font: inherit;
   font-weight: 800;
   padding: 0.5rem 1.2rem;
-  border-radius: 999px;
+  border-radius: 0;
   border: 1px solid var(--line);
   background: transparent;
   color: var(--muted);
@@ -854,8 +874,8 @@ a {
   display: block;
 }
 
-.template-preview:hover img {
-  filter: brightness(1.05);
+.template-preview:hover {
+  border-color: var(--accent);
 }
 
 .modal-overlay {
@@ -892,7 +912,7 @@ a {
   flex: none;
   width: 2.6rem;
   height: 2.6rem;
-  border-radius: 50%;
+  border-radius: 0;
   border: 1px solid var(--line);
   background: transparent;
   color: var(--ink);
@@ -1205,7 +1225,7 @@ a {
   max-width: calc(100% - 2rem);
   object-fit: contain;
   border: 6px solid var(--ink);
-  border-radius: 24px;
+  border-radius: 0;
   background: var(--surface);
 }
 
@@ -1214,7 +1234,7 @@ a {
   right: 0.6rem;
   bottom: 0.6rem;
   padding: 0.2rem 0.7rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--band);
   color: var(--band-ink);
   font-size: 0.78rem;
@@ -1222,6 +1242,10 @@ a {
   opacity: 0;
   transition: opacity 0.15s ease;
   pointer-events: none;
+}
+
+.product-shot-frame:hover {
+  border-color: var(--accent);
 }
 
 .product-shot-frame:hover .product-shot-zoom,
@@ -1289,7 +1313,7 @@ a {
   color: var(--ink);
   background: transparent;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 0;
   padding: 0.45rem 1rem;
   cursor: pointer;
 }
@@ -1384,10 +1408,6 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  .status i {
-    animation: none;
   }
 
   .btn {

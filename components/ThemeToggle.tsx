@@ -26,7 +26,7 @@ export default function ThemeToggle() {
       aria-label={theme === "dark" ? "Tema claro" : "Tema preto"}
       title={theme === "dark" ? "Tema claro" : "Tema preto"}
     >
-      <span aria-hidden="true">{theme === "dark" ? "○" : "●"}</span>
+      <span aria-hidden="true">{theme === "dark" ? "□" : "■"}</span>
       {theme === "dark" ? "Claro" : "Preto"}
     </button>
   );
