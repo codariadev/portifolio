@@ -17,7 +17,7 @@ const body = Inter({
 const siteUrl = "https://codariadev.vercel.app";
 const title = "Lucas Eduardo Alves | Desenvolvedor Full-Stack";
 const description =
-  "Portfólio de Lucas Eduardo Alves, desenvolvedor full-stack em Palhoça/SC. Next.js, React, TypeScript, PostgreSQL, pagamentos online e SEO técnico. Sistemas, landing pages e produtos por contratação para barbearias, salões e produtoras de eventos. Aberto a freelas no Brasil e no exterior.";
+  "Portfólio de Lucas Eduardo Alves (@codariadev), desenvolvedor full-stack em Palhoça/SC. Trabalhos selecionados em landing pages e sistemas próprios, com ponte para as vitrines de landing pages e de sistemas CodariaDev.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -58,8 +58,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}",
           }}
         />
-        <Analytics />
         {children}
+        <Analytics />
       </body>
     </html>
   );
