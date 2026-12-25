@@ -23,8 +23,8 @@ const cases = [
     problem: "Barbearias e salões presos em caderno e planilha para agenda, clientes e dinheiro.",
     build: "Sistema de gestão completo: agendamento, clientes, financeiro, PDV com estoque, comissões e filiais, com cobrança recorrente integrada.",
     result: "Produto em produção, contratado e configurado direto comigo, sem fila de suporte genérico.",
-    href: "https://codariasaas.vercel.app",
-    linkLabel: "Ver o sistema",
+    href: "https://codariadev-vitrine.vercel.app/sistemas#codaria-saas",
+    linkLabel: "Ver na vitrine de sistemas",
   },
   {
     index: "03",
@@ -33,8 +33,8 @@ const cases = [
     problem: "Restaurante e padaria precisam operar PDV, cozinha e garçom sem depender da internet.",
     build: "Sistema offline-first com PDV, tela de cozinha e app do garçom, sincronizando com a nuvem quando a conexão volta.",
     result: "Operação completa construída e em teste, no mesmo modelo de contratação dos outros sistemas Codaria.",
-    href: "https://github.com/codariadev/codariafood",
-    linkLabel: "Ver o código",
+    href: "https://codariadev-vitrine.vercel.app/sistemas#codariafood",
+    linkLabel: "Ver na vitrine de sistemas",
   },
   {
     index: "04",
@@ -43,8 +43,8 @@ const cases = [
     problem: "Produtora de eventos vendendo ingresso sem controle de portaria nem do próprio dinheiro.",
     build: "Venda online com QR code nominal e conferência de documento na portaria pelo celular, com o pagamento caindo direto na conta da produtora.",
     result: "Da venda à portaria em um sistema só, com bilheteria na conta de quem produz o evento.",
-    href: "https://codariatickets.vercel.app",
-    linkLabel: "Ver o sistema",
+    href: "https://codariadev-vitrine.vercel.app/sistemas#codariatickets",
+    linkLabel: "Ver na vitrine de sistemas",
   },
   {
     index: "05",
@@ -53,8 +53,8 @@ const cases = [
     problem: "Restaurante e lanchonete recebendo pedido bagunçado, sem cardápio próprio para compartilhar.",
     build: "Cardápio multi-tenant: cada loja com seu link e QR code, categorias, carrinho e pedido finalizado no WhatsApp da loja, com painel do dono.",
     result: "O cliente monta o pedido sozinho e a loja recebe tudo organizado na conversa.",
-    href: "https://github.com/codariadev/cardapio-digital",
-    linkLabel: "Ver o código",
+    href: "https://codariadev-vitrine.vercel.app/sistemas#cardapio-digital",
+    linkLabel: "Ver na vitrine de sistemas",
   },
 ];
 
@@ -145,13 +145,13 @@ export default function HomeContent() {
               <p className="bridge-kind">Vitrine de landing pages</p>
               <h3>Uma página que apresenta a tua empresa e chama o cliente para conversar</h3>
               <p>Modelos por setor, prontos para personalizar com o nome, as cores e os serviços da tua empresa.</p>
-              <span className="bridge-cta">Vê como ficaria com o nome da tua empresa →</span>
+              <span className="bridge-cta">Ver modelos de landing page →</span>
             </a>
             <a className="bridge bridge-sistemas" href="https://codariadev-vitrine.vercel.app/sistemas" target="_blank" rel="noopener noreferrer">
               <p className="bridge-kind">Vitrine de sistemas</p>
               <h3>Agenda, PDV, ingressos e cardápio: sistema pronto, configurado para ti</h3>
               <p>Os sistemas Codaria que tu viste nos casos acima, apresentados para contratação direta comigo.</p>
-              <span className="bridge-cta">Vê como ficaria com o nome da tua empresa →</span>
+              <span className="bridge-cta">Ver os sistemas Codaria →</span>
             </a>
           </div>
         </section>
